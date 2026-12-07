@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Run output: session summaries, audio dumps, probe reports (device-specific)
+logs/
+reports/
+*.wav
+
+# Your console's Live ID and address (personal)
+xbox-wake.json
